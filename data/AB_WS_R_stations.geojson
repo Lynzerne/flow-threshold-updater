@@ -4648,9 +4648,51 @@
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 0.7715048472011807,
+            "Daily flow": 0.7690300445921878,
             "Q80": 0.1,
             "Q95": 0.04,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 0.7579269223971095,
+            "Q80": 0.1,
+            "Q95": 0.04,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 0.7434967637723473,
+            "Q80": 0.1,
+            "Q95": 0.04,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 0.7295125537287129,
+            "Q80": 0.1,
+            "Q95": 0.04,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 0.7146612997061478,
+            "Q80": 0.1,
+            "Q95": 0.04,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 0.702727092707545,
+            "Q80": 0.1,
+            "Q95": 0.04,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 0.6979273438941491,
+            "Q80": 0.1,
+            "Q95": 0.028,
             "is_revised": false
           }
         ]
@@ -11974,9 +12016,51 @@
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 349.79900267513517,
+            "Daily flow": 348.5156295597519,
             "Q80": 143.0,
             "Q95": 119.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 342.714073958073,
+            "Q80": 143.0,
+            "Q95": 119.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 335.16435428411785,
+            "Q80": 143.0,
+            "Q95": 119.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 328.25458719779897,
+            "Q80": 143.0,
+            "Q95": 119.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 321.1154707090051,
+            "Q80": 143.0,
+            "Q95": 119.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 314.907211922572,
+            "Q80": 143.0,
+            "Q95": 119.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 311.29905612860387,
+            "Q80": 141.0,
+            "Q95": 112.0,
             "is_revised": false
           }
         ]
@@ -18446,6 +18530,36 @@
           },
           {
             "date": "2026-12-18",
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
             "IO": 0.7,
             "is_revised": false
           }
@@ -25762,16 +25876,58 @@
           },
           {
             "date": "2026-12-17",
-            "Daily flow": 3.285277887819288,
+            "Daily flow": 4.837574478413573,
             "Q80": 3.5,
             "Q95": 2.75,
             "is_revised": false
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 3.2675889684340635,
+            "Daily flow": 4.7957593371237675,
             "Q80": 3.5,
             "Q95": 2.75,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 4.760934247223341,
+            "Q80": 3.5,
+            "Q95": 2.75,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 4.743845366210088,
+            "Q80": 3.5,
+            "Q95": 2.75,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 4.695916834253139,
+            "Q80": 3.5,
+            "Q95": 2.75,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 4.649225572004138,
+            "Q80": 3.5,
+            "Q95": 2.75,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 4.6050047672147105,
+            "Q80": 3.5,
+            "Q95": 2.75,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 4.570781212664506,
+            "Q80": 3.2,
+            "Q95": 2.5300000000000002,
             "is_revised": false
           }
         ]
@@ -29988,16 +30144,58 @@
           },
           {
             "date": "2026-12-17",
-            "Daily flow": 10.502763265454988,
+            "Daily flow": 10.508491779277723,
             "Q80": 6.3,
             "Q95": 5.39,
             "is_revised": false
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 10.346134639146385,
+            "Daily flow": 10.173296011634763,
             "Q80": 6.3,
             "Q95": 5.39,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 9.47275760670645,
+            "Q80": 6.3,
+            "Q95": 5.39,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 10.162590080704446,
+            "Q80": 6.3,
+            "Q95": 5.39,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 3.3781359858581133,
+            "Q80": 6.3,
+            "Q95": 5.39,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 4.099251182569975,
+            "Q80": 6.3,
+            "Q95": 5.39,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 15.096133131499528,
+            "Q80": 6.3,
+            "Q95": 5.39,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 13.590855050599204,
+            "Q80": 5.7700000000000005,
+            "Q95": 4.9,
             "is_revised": false
           }
         ]
@@ -33953,16 +34151,58 @@
           },
           {
             "date": "2026-12-17",
-            "Daily flow": 1.2645197357739295,
+            "Daily flow": 1.0177917808677959,
             "WCO": 1.265,
             "IO": 1.15,
             "is_revised": false
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 1.3304973948785346,
+            "Daily flow": 1.1183217470581701,
             "WCO": 1.265,
             "IO": 1.15,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 1.111816739748326,
+            "WCO": 1.265,
+            "IO": 1.15,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 1.1401185763707289,
+            "WCO": 1.265,
+            "IO": 1.15,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 1.2579284402220847,
+            "WCO": 1.265,
+            "IO": 1.15,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 1.6102347907308392,
+            "WCO": 1.265,
+            "IO": 1.15,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 1.435292748942812,
+            "WCO": 1.265,
+            "IO": 1.15,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 1.1491218418235576,
+            "WCO": 1.1990000000000003,
+            "IO": 1.09,
             "is_revised": false
           }
         ]
@@ -37171,7 +37411,37 @@
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 79.20348142646493,
+            "Daily flow": 79.04431307413914,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 78.39426057272699,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 77.86364343258109,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 77.68912075519529,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 77.0530647823939,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 76.2396492300374,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 75.86275339294006,
             "is_revised": false
           }
         ]
@@ -40402,6 +40672,36 @@
           },
           {
             "date": "2026-12-18",
+            "IO": 0.283,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 0.283,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 0.283,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 0.283,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 0.283,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 0.283,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
             "IO": 0.283,
             "is_revised": false
           }
@@ -55189,6 +55489,46 @@
             "date": "2026-12-14",
             "IO": 0.934455937575389,
             "is_revised": false
+          },
+          {
+            "date": "2026-12-17",
+            "IO": 0.934455937575389,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-18",
+            "IO": 0.934455937575389,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 0.934455937575389,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 0.934455937575389,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 0.934455937575389,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 0.934455937575389,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 0.934455937575389,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "IO": 0.934455937575389,
+            "is_revised": false
           }
         ]
       }
@@ -61956,6 +62296,36 @@
             "date": "2026-12-18",
             "IO": 0.2,
             "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 0.2,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 0.2,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 0.2,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 0.2,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 0.2,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "IO": 0.2,
+            "is_revised": false
           }
         ]
       }
@@ -65198,6 +65568,36 @@
           },
           {
             "date": "2026-12-18",
+            "IO": 0.142,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 0.142,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 0.142,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 0.142,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 0.142,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 0.142,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
             "IO": 0.142,
             "is_revised": false
           }
@@ -72417,7 +72817,37 @@
           },
           {
             "date": "2026-12-17",
-            "Daily flow": 7.678268609262631,
+            "Daily flow": 7.681357396656528,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-18",
+            "Daily flow": 7.833777495169064,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 7.806540261642282,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 7.872641852405068,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 7.464458502245952,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 7.4263231536686645,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 7.479582152646123,
             "is_revised": false
           }
         ]
@@ -79673,6 +80103,42 @@
             "Q80": 36.300000000000004,
             "Q95": 23.1,
             "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Q80": 36.300000000000004,
+            "Q95": 23.1,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Q80": 36.300000000000004,
+            "Q95": 23.1,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Q80": 36.300000000000004,
+            "Q95": 23.1,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Q80": 36.300000000000004,
+            "Q95": 23.1,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Q80": 36.300000000000004,
+            "Q95": 23.1,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Q80": 37.9,
+            "Q95": 22.8,
+            "is_revised": false
           }
         ]
       }
@@ -82961,6 +83427,36 @@
           },
           {
             "date": "2026-12-18",
+            "IO": 2.26534772745549,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 2.26534772745549,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 2.26534772745549,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 2.26534772745549,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 2.26534772745549,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 2.26534772745549,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
             "IO": 2.26534772745549,
             "is_revised": false
           }
@@ -89718,7 +90214,49 @@
           },
           {
             "date": "2026-12-17",
-            "Daily flow": 111.66511040552089,
+            "Daily flow": 109.92650140331705,
+            "Q80": 21.5,
+            "Q95": 16.1,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-18",
+            "Daily flow": 117.73693843392181,
+            "Q80": 21.5,
+            "Q95": 16.1,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 130.86987165451222,
+            "Q80": 21.5,
+            "Q95": 16.1,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 114.89608349231519,
+            "Q80": 21.5,
+            "Q95": 16.1,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 101.65796451626764,
+            "Q80": 21.5,
+            "Q95": 16.1,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 103.14293127984729,
+            "Q80": 21.5,
+            "Q95": 16.1,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 98.91112408609514,
             "Q80": 21.5,
             "Q95": 16.1,
             "is_revised": false
@@ -94102,6 +94640,42 @@
             "Q80": 60.1,
             "Q95": 31.0,
             "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Q80": 60.1,
+            "Q95": 31.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Q80": 60.1,
+            "Q95": 31.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Q80": 60.1,
+            "Q95": 31.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Q80": 60.1,
+            "Q95": 31.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Q80": 60.1,
+            "Q95": 31.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Q80": 65.4,
+            "Q95": 33.4,
+            "is_revised": false
           }
         ]
       }
@@ -97742,6 +98316,36 @@
             "date": "2026-12-18",
             "IO": 42.4752698897904,
             "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 42.4752698897904,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 42.4752698897904,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 42.4752698897904,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 42.4752698897904,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 42.4752698897904,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "IO": 42.4752698897904,
+            "is_revised": false
           }
         ]
       }
@@ -101072,13 +101676,49 @@
           },
           {
             "date": "2026-12-17",
-            "Daily flow": 0.23195887896809642,
+            "Daily flow": 0.29445277905407313,
             "IO": 0.156,
             "is_revised": false
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 0.23100957946081604,
+            "Daily flow": 0.29321167187273917,
+            "IO": 0.156,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 0.2914055141436561,
+            "IO": 0.156,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 0.2891544039488668,
+            "IO": 0.156,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 0.2866580789639444,
+            "IO": 0.156,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 0.28265439793670266,
+            "IO": 0.156,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 0.277649674322387,
+            "IO": 0.156,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 0.2747859647430521,
             "IO": 0.156,
             "is_revised": false
           }
@@ -105280,16 +105920,58 @@
           },
           {
             "date": "2026-12-17",
-            "Daily flow": 1.0488830524651873,
+            "Daily flow": 1.0639547374926108,
             "Q80": 1.33,
             "Q95": 1.07,
             "is_revised": false
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 1.0415517721777119,
+            "Daily flow": 1.0605558919522096,
             "Q80": 1.33,
             "Q95": 1.07,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 1.062577360941657,
+            "Q80": 1.33,
+            "Q95": 1.07,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 1.0654349273750199,
+            "Q80": 1.33,
+            "Q95": 1.07,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 1.0663266322668226,
+            "Q80": 1.33,
+            "Q95": 1.07,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 1.0697129453466174,
+            "Q80": 1.33,
+            "Q95": 1.07,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 1.080834668574492,
+            "Q80": 1.33,
+            "Q95": 1.07,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 1.0909388049754747,
+            "Q80": 1.27,
+            "Q95": 0.988,
             "is_revised": false
           }
         ]
@@ -108520,6 +109202,36 @@
           },
           {
             "date": "2026-12-18",
+            "IO": 0.094,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 0.094,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 0.094,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 0.094,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 0.094,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 0.094,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
             "IO": 0.094,
             "is_revised": false
           }
@@ -115319,9 +116031,51 @@
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 98.81459644617158,
+            "Daily flow": 98.90456485499365,
             "Q80": 48.5,
             "Q95": 40.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 99.30036878504285,
+            "Q80": 48.5,
+            "Q95": 40.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 99.68596485938387,
+            "Q80": 48.5,
+            "Q95": 40.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 99.67540666310668,
+            "Q80": 48.5,
+            "Q95": 40.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 99.50039491980588,
+            "Q80": 48.5,
+            "Q95": 40.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 99.23757536410382,
+            "Q80": 48.5,
+            "Q95": 40.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 99.09925403625253,
+            "Q80": 45.6,
+            "Q95": 40.5,
             "is_revised": false
           }
         ]
@@ -118542,6 +119296,36 @@
           },
           {
             "date": "2026-12-18",
+            "Minimum flow": 0.566336931863872,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Minimum flow": 0.566336931863872,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Minimum flow": 0.566336931863872,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Minimum flow": 0.566336931863872,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Minimum flow": 0.566336931863872,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Minimum flow": 0.566336931863872,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
             "Minimum flow": 0.566336931863872,
             "is_revised": false
           }
@@ -121928,13 +122712,49 @@
           },
           {
             "date": "2026-12-17",
-            "Daily flow": 0.24724947461468771,
+            "Daily flow": 0.35057275632193935,
             "IO": 0.187,
             "is_revised": false
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 0.24632163010624797,
+            "Daily flow": 0.3472031082979747,
+            "IO": 0.187,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 0.34552008918429294,
+            "IO": 0.187,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 0.3434997430454644,
+            "IO": 0.187,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 0.3419618259784872,
+            "IO": 0.187,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 0.3402742205212945,
+            "IO": 0.187,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 0.33869438807159197,
+            "IO": 0.187,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 0.3368546071939549,
             "IO": 0.187,
             "is_revised": false
           }
@@ -128713,16 +129533,58 @@
           },
           {
             "date": "2026-12-17",
-            "Daily flow": 1.6225232426345684,
+            "Daily flow": 1.3859909775839483,
             "WCO": 1.6500000000000001,
             "IO": 1.5,
             "is_revised": false
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 1.6143720829729096,
+            "Daily flow": 1.3719562268264747,
             "WCO": 1.6500000000000001,
             "IO": 1.5,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 1.3529967403765295,
+            "WCO": 1.6500000000000001,
+            "IO": 1.5,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 1.3337037138089163,
+            "WCO": 1.6500000000000001,
+            "IO": 1.5,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 1.3138283397230275,
+            "WCO": 1.6500000000000001,
+            "IO": 1.5,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 1.296143279672536,
+            "WCO": 1.6500000000000001,
+            "IO": 1.5,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 1.2870528901056697,
+            "WCO": 1.6500000000000001,
+            "IO": 1.5,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 1.2836621424811785,
+            "WCO": 1.584,
+            "IO": 1.44,
             "is_revised": false
           }
         ]
@@ -151537,15 +152399,57 @@
           },
           {
             "date": "2026-12-17",
-            "Daily flow": 4.905822655628171,
+            "Daily flow": 5.041638586512929,
             "WCO": 3.5200000000000005,
             "IO": 3.2,
             "is_revised": false
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 4.857493060194884,
+            "Daily flow": 4.313227725467918,
             "WCO": 3.5200000000000005,
+            "IO": 3.2,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 4.555110592341099,
+            "WCO": 3.5200000000000005,
+            "IO": 3.2,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 4.455469225434457,
+            "WCO": 3.5200000000000005,
+            "IO": 3.2,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 4.459742126167808,
+            "WCO": 3.5200000000000005,
+            "IO": 3.2,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 4.646699199729057,
+            "WCO": 3.5200000000000005,
+            "IO": 3.2,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 6.175735098903823,
+            "WCO": 3.5200000000000005,
+            "IO": 3.2,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 7.5243302403978305,
+            "WCO": 4.496349059392072,
             "IO": 3.2,
             "is_revised": false
           }
@@ -155204,16 +156108,58 @@
           },
           {
             "date": "2026-12-17",
-            "Daily flow": 0.7040015412982844,
+            "Daily flow": 0.5164631993719727,
             "WCO": 0.6050000000000001,
             "IO": 0.55,
             "is_revised": false
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 0.6955276851979292,
+            "Daily flow": 0.5087128447836937,
             "WCO": 0.6050000000000001,
             "IO": 0.55,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 0.5018694995144073,
+            "WCO": 0.6050000000000001,
+            "IO": 0.55,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 0.4950422384135629,
+            "WCO": 0.6050000000000001,
+            "IO": 0.55,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 0.48806164261081125,
+            "WCO": 0.6050000000000001,
+            "IO": 0.55,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 0.4811487892351044,
+            "WCO": 0.6050000000000001,
+            "IO": 0.55,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 0.4753260233958847,
+            "WCO": 0.6050000000000001,
+            "IO": 0.55,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 0.4723160382585228,
+            "WCO": 0.55,
+            "IO": 0.5,
             "is_revised": false
           }
         ]
@@ -158249,6 +159195,36 @@
             "date": "2026-12-18",
             "Minimum flow": 0.0566336931863872,
             "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Minimum flow": 0.0566336931863872,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Minimum flow": 0.0566336931863872,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Minimum flow": 0.0566336931863872,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Minimum flow": 0.0566336931863872,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Minimum flow": 0.0566336931863872,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Minimum flow": 0.0566336931863872,
+            "is_revised": false
           }
         ]
       }
@@ -160612,6 +161588,36 @@
           },
           {
             "date": "2026-12-18",
+            "IO": 0.396,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 0.396,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 0.396,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 0.396,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 0.396,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 0.396,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
             "IO": 0.396,
             "is_revised": false
           }
@@ -167926,9 +168932,51 @@
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 0.8809437903177844,
+            "Daily flow": 0.8772517513911928,
             "Q80": 0.401,
             "Q95": 0.18,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 0.8607845999126627,
+            "Q80": 0.401,
+            "Q95": 0.18,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 0.839921117505702,
+            "Q80": 0.401,
+            "Q95": 0.18,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 0.8214922910757528,
+            "Q80": 0.401,
+            "Q95": 0.18,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 0.8042156573638655,
+            "Q80": 0.401,
+            "Q95": 0.18,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 0.7887125753774985,
+            "Q80": 0.401,
+            "Q95": 0.18,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 0.7800353623829256,
+            "Q80": 0.421,
+            "Q95": 0.156,
             "is_revised": false
           }
         ]
@@ -171202,7 +172250,37 @@
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 33.480957413989074,
+            "Daily flow": 33.34378643494732,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 32.89260029787226,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 32.701223567832216,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 32.35505566769846,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 31.85922375337835,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 31.445127012363006,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 31.179718260029013,
             "is_revised": false
           }
         ]
@@ -174429,6 +175507,36 @@
           },
           {
             "date": "2026-12-18",
+            "IO": 0.468,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 0.468,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 0.468,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 0.468,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 0.468,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 0.468,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
             "IO": 0.468,
             "is_revised": false
           }
@@ -178063,6 +179171,36 @@
             "date": "2026-12-18",
             "IO": 0.19,
             "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 0.19,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 0.19,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 0.19,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 0.19,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 0.19,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "IO": 0.15,
+            "is_revised": false
           }
         ]
       }
@@ -181321,6 +182459,46 @@
           {
             "date": "2026-12-14",
             "IO": 0.44,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-17",
+            "IO": 0.4,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-18",
+            "IO": 0.4,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 0.4,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 0.4,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 0.4,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 0.4,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 0.4,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "IO": 0.38,
             "is_revised": false
           }
         ]
@@ -185522,9 +186700,51 @@
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 68.74395090113869,
+            "Daily flow": 68.6869573008488,
             "Q80": 41.900000000000006,
             "Q95": 35.800000000000004,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 68.41253731862284,
+            "Q80": 41.900000000000006,
+            "Q95": 35.800000000000004,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 67.99166668829218,
+            "Q80": 41.900000000000006,
+            "Q95": 35.800000000000004,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 67.49979848696738,
+            "Q80": 41.900000000000006,
+            "Q95": 35.800000000000004,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 66.76182424469619,
+            "Q80": 41.900000000000006,
+            "Q95": 35.800000000000004,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 65.70943039815273,
+            "Q80": 41.900000000000006,
+            "Q95": 35.800000000000004,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 64.86837559039317,
+            "Q80": 39.6,
+            "Q95": 34.9,
             "is_revised": false
           }
         ]
@@ -188726,6 +189946,36 @@
           },
           {
             "date": "2026-12-18",
+            "IO": 0.156,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 0.156,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 0.156,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 0.156,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 0.156,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 0.156,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
             "IO": 0.156,
             "is_revised": false
           }
@@ -192921,9 +194171,51 @@
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 0.9231708404432785,
+            "Daily flow": 0.9172958542561981,
             "Q80": 0.561,
             "Q95": 0.255,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 0.8927550270685825,
+            "Q80": 0.561,
+            "Q95": 0.255,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 0.8653907017624537,
+            "Q80": 0.561,
+            "Q95": 0.255,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 0.8399458060328742,
+            "Q80": 0.561,
+            "Q95": 0.255,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 0.8178263623599267,
+            "Q80": 0.561,
+            "Q95": 0.255,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 0.797781815867324,
+            "Q80": 0.561,
+            "Q95": 0.255,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 0.7856652583347242,
+            "Q80": 0.47500000000000003,
+            "Q95": 0.269,
             "is_revised": false
           }
         ]
@@ -196248,13 +197540,49 @@
           },
           {
             "date": "2026-12-17",
-            "Daily flow": 3.2634173117568537,
+            "Daily flow": 4.131072862071355,
             "IO": 2.26534772745549,
             "is_revised": false
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 3.2487952306876546,
+            "Daily flow": 4.109869664134722,
+            "IO": 2.26534772745549,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 4.070533916284174,
+            "IO": 2.26534772745549,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 4.029738179041573,
+            "IO": 2.26534772745549,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 4.003831342418488,
+            "IO": 2.26534772745549,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 3.990426279679215,
+            "IO": 2.26534772745549,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 3.9652668850519364,
+            "IO": 2.26534772745549,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 3.939768857930021,
             "IO": 2.26534772745549,
             "is_revised": false
           }
@@ -200450,9 +201778,51 @@
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 1.4737942335388938,
+            "Daily flow": 1.464942857824302,
             "Q80": 0.48,
             "Q95": 0.271,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 1.4329295712133072,
+            "Q80": 0.48,
+            "Q95": 0.271,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 1.410906299484669,
+            "Q80": 0.48,
+            "Q95": 0.271,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 1.3877777973574714,
+            "Q80": 0.48,
+            "Q95": 0.271,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 1.3598134017189802,
+            "Q80": 0.48,
+            "Q95": 0.271,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 1.322620508371749,
+            "Q80": 0.48,
+            "Q95": 0.271,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 1.2955610911275446,
+            "Q80": 0.395,
+            "Q95": 0.215,
             "is_revised": false
           }
         ]
@@ -203580,6 +204950,36 @@
           },
           {
             "date": "2026-12-18",
+            "IO": 0.046,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 0.046,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 0.046,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 0.046,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 0.046,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 0.046,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
             "IO": 0.046,
             "is_revised": false
           }
@@ -206787,6 +208187,36 @@
           },
           {
             "date": "2026-12-18",
+            "Minimum flow": 0.085,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Minimum flow": 0.085,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Minimum flow": 0.085,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Minimum flow": 0.085,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Minimum flow": 0.085,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Minimum flow": 0.085,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
             "Minimum flow": 0.085,
             "is_revised": false
           }
@@ -210069,6 +211499,36 @@
             "date": "2026-12-18",
             "IO": 0.934455937575389,
             "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 0.934455937575389,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 0.934455937575389,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 0.934455937575389,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 0.934455937575389,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 0.934455937575389,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "IO": 0.934455937575389,
+            "is_revised": false
           }
         ]
       }
@@ -213197,7 +214657,37 @@
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 46.648035377542804,
+            "Daily flow": 46.543841674480284,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 46.21990062163971,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 46.161756762798106,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 46.075741094499975,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 45.9783486180018,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 45.73209919512362,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 45.49664642941003,
             "is_revised": false
           }
         ]
@@ -216825,6 +218315,36 @@
           {
             "date": "2026-12-18",
             "IO": 0.12,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 0.12,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 0.12,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 0.12,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 0.12,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 0.12,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "IO": 0.11,
             "is_revised": false
           }
         ]
@@ -224079,16 +225599,58 @@
           },
           {
             "date": "2026-12-17",
-            "Daily flow": 0.5946764595896535,
+            "Daily flow": 0.9487189942653187,
             "Q80": 0.906,
             "Q95": 0.77,
             "is_revised": false
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 0.5818707799095709,
+            "Daily flow": 0.9387817141831301,
             "Q80": 0.906,
             "Q95": 0.77,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 0.933385762323874,
+            "Q80": 0.906,
+            "Q95": 0.77,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 0.9327384072138003,
+            "Q80": 0.906,
+            "Q95": 0.77,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 0.9319013580034398,
+            "Q80": 0.906,
+            "Q95": 0.77,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 0.9316218648364871,
+            "Q80": 0.906,
+            "Q95": 0.77,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 0.9330813297683263,
+            "Q80": 0.906,
+            "Q95": 0.77,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 0.9353603056691414,
+            "Q80": 0.897,
+            "Q95": 0.7030000000000001,
             "is_revised": false
           }
         ]
@@ -226946,12 +228508,42 @@
           },
           {
             "date": "2026-12-17",
-            "Daily flow": 39.419924620394234,
+            "Daily flow": 39.4296106069989,
             "is_revised": false
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 39.5823443839472,
+            "Daily flow": 48.083365303233656,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 48.76438257088655,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 37.386110061084565,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 34.875854401825286,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 35.00105520302052,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 36.15022393466487,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 35.70602963040802,
             "is_revised": false
           }
         ]
@@ -230945,16 +232537,58 @@
           },
           {
             "date": "2026-12-17",
-            "Daily flow": 2.645554463442087,
+            "Daily flow": 2.0475592498791104,
             "WCO": 4.015000000000001,
             "IO": 3.65,
             "is_revised": false
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 2.597558465320887,
+            "Daily flow": 1.9859012671017715,
             "WCO": 4.015000000000001,
             "IO": 3.65,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 1.9296010288453982,
+            "WCO": 4.015000000000001,
+            "IO": 3.65,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 1.8930047059338344,
+            "WCO": 4.015000000000001,
+            "IO": 3.65,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 1.8535637084675274,
+            "WCO": 4.015000000000001,
+            "IO": 3.65,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 1.8294657561818204,
+            "WCO": 4.015000000000001,
+            "IO": 3.65,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 1.817924483353567,
+            "WCO": 4.015000000000001,
+            "IO": 3.65,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 1.824928038607779,
+            "WCO": 3.7730000000000006,
+            "IO": 3.43,
             "is_revised": false
           }
         ]
@@ -234385,7 +236019,43 @@
           },
           {
             "date": "2026-12-17",
-            "Daily flow": 9.571375000023544,
+            "Daily flow": 8.042291666686287,
+            "IO": 4.033,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-18",
+            "Daily flow": 8.386166666663705,
+            "IO": 4.033,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 7.348624999989522,
+            "IO": 4.033,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 7.430458333312918,
+            "IO": 4.033,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 7.335374999989925,
+            "IO": 4.033,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 7.433250000042079,
+            "IO": 4.033,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 8.22986363639159,
             "IO": 4.033,
             "is_revised": false
           }
@@ -238722,9 +240392,51 @@
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 16.212075273451653,
+            "Daily flow": 16.181417158310243,
             "Q80": 1.54,
             "Q95": 0.924,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 16.058784700747868,
+            "Q80": 1.54,
+            "Q95": 0.924,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 15.935809037379256,
+            "Q80": 1.54,
+            "Q95": 0.924,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 15.81407585405207,
+            "Q80": 1.54,
+            "Q95": 0.924,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 15.706126988640593,
+            "Q80": 1.54,
+            "Q95": 0.924,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 15.619053826907473,
+            "Q80": 1.54,
+            "Q95": 0.924,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 15.553685663865515,
+            "Q80": 1.43,
+            "Q95": 0.791,
             "is_revised": false
           }
         ]
@@ -242739,6 +244451,36 @@
             "date": "2026-12-18",
             "IO": 999.0,
             "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 999.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 999.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 999.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 999.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 999.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "IO": 999.0,
+            "is_revised": false
           }
         ]
       }
@@ -246555,15 +248297,57 @@
           },
           {
             "date": "2026-12-17",
-            "Daily flow": 0.08947718832479605,
+            "Daily flow": 0.08445844499442028,
             "Q80": 0.10200000000000001,
             "IO": 0.7,
             "is_revised": false
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 0.08784886432856485,
+            "Daily flow": 0.08249743934935495,
             "Q80": 0.10200000000000001,
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 0.08098775277090552,
+            "Q80": 0.10200000000000001,
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 0.07971649106711012,
+            "Q80": 0.10200000000000001,
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 0.07831461298606887,
+            "Q80": 0.10200000000000001,
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 0.07650058489056447,
+            "Q80": 0.10200000000000001,
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 0.07468667581367694,
+            "Q80": 0.10200000000000001,
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 0.07328640068848064,
+            "Q80": 0.099,
             "IO": 0.7,
             "is_revised": false
           }
@@ -250115,6 +251899,36 @@
           },
           {
             "date": "2026-12-18",
+            "IO": 0.934455937575389,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 0.934455937575389,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 0.934455937575389,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 0.934455937575389,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 0.934455937575389,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 0.934455937575389,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
             "IO": 0.934455937575389,
             "is_revised": false
           }
@@ -255797,7 +257611,37 @@
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 7.433223175359059,
+            "Daily flow": 7.4131754924746325,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 7.3371984457419135,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 7.265351489552152,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 7.173312827186683,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 7.103699085394408,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 7.058673448294183,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 7.037018247321697,
             "is_revised": false
           }
         ]
@@ -271565,9 +273409,51 @@
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 12.521328965889962,
+            "Daily flow": 12.503283364801009,
             "Q80": 9.49,
             "Q95": 8.02,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 12.425385108216197,
+            "Q80": 9.49,
+            "Q95": 8.02,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 12.333926147847821,
+            "Q80": 9.49,
+            "Q95": 8.02,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 12.25577953597739,
+            "Q80": 9.49,
+            "Q95": 8.02,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 12.185724155678109,
+            "Q80": 9.49,
+            "Q95": 8.02,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 12.141492809880496,
+            "Q80": 9.49,
+            "Q95": 8.02,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 12.163481308253719,
+            "Q80": 9.200000000000001,
+            "Q95": 7.8100000000000005,
             "is_revised": false
           }
         ]
@@ -275317,6 +277203,36 @@
             "date": "2026-12-18",
             "IO": 0.7,
             "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "IO": 0.7,
+            "is_revised": false
           }
         ]
       }
@@ -278583,6 +280499,36 @@
             "date": "2026-12-18",
             "IO": 2.74673411953978,
             "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 2.74673411953978,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 2.74673411953978,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 2.74673411953978,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 2.74673411953978,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 2.74673411953978,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "IO": 2.74673411953978,
+            "is_revised": false
           }
         ]
       }
@@ -280742,6 +282688,36 @@
           },
           {
             "date": "2026-12-18",
+            "Minimum flow": 0.396,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Minimum flow": 0.396,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Minimum flow": 0.396,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Minimum flow": 0.396,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Minimum flow": 0.396,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Minimum flow": 0.396,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
             "Minimum flow": 0.396,
             "is_revised": false
           }
@@ -286575,7 +288551,37 @@
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 2.4060981235716783,
+            "Daily flow": 2.396796932765208,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 2.361338564721235,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 2.3315297615025536,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 2.303208509708267,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 2.2714764255822235,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 2.228093746195996,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 2.197558390670627,
             "is_revised": false
           }
         ]
@@ -290771,6 +292777,42 @@
           {
             "date": "2026-12-18",
             "Q80": 0.155,
+            "Q95": 0.066,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Q80": 0.155,
+            "Q95": 0.066,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Q80": 0.155,
+            "Q95": 0.066,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Q80": 0.155,
+            "Q95": 0.066,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Q80": 0.155,
+            "Q95": 0.066,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Q80": 0.155,
+            "Q95": 0.066,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Q80": 0.148,
             "Q95": 0.066,
             "is_revised": false
           }
@@ -302826,14 +304868,50 @@
           },
           {
             "date": "2026-12-17",
-            "Daily flow": 2.9042300348097627,
+            "Daily flow": 2.501332400651302,
             "IO": 1.29,
             "is_revised": false
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 2.3464753259831923,
+            "Daily flow": 2.9242425426129954,
             "IO": 1.29,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 2.8087381904980715,
+            "IO": 1.29,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 2.7181441090581253,
+            "IO": 1.29,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 1.9238250654791182,
+            "IO": 1.29,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 1.4431532939185503,
+            "IO": 1.29,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 1.6720037084774368,
+            "IO": 1.29,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 1.754301269473217,
+            "IO": 1.2,
             "is_revised": false
           }
         ]
@@ -305284,6 +307362,36 @@
           },
           {
             "date": "2026-12-18",
+            "IO": 0.046,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 0.046,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 0.046,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 0.046,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 0.046,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 0.046,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
             "IO": 0.046,
             "is_revised": false
           }
@@ -312627,9 +314735,51 @@
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 0.552281584273084,
+            "Daily flow": 0.5505913940067974,
             "Q80": 0.3,
             "Q95": 0.13,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 0.5446817587219739,
+            "Q80": 0.3,
+            "Q95": 0.13,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 0.5416077433967624,
+            "Q80": 0.3,
+            "Q95": 0.13,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 0.5396587817629489,
+            "Q80": 0.3,
+            "Q95": 0.13,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 0.538414127536319,
+            "Q80": 0.3,
+            "Q95": 0.13,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 0.5366169091226276,
+            "Q80": 0.3,
+            "Q95": 0.13,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 0.5349077490611814,
+            "Q80": 0.271,
+            "Q95": 0.115,
             "is_revised": false
           }
         ]
@@ -314687,7 +316837,37 @@
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 1.1887891149631267,
+            "Daily flow": 1.1983091437168305,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 1.2305533064114653,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 1.2474204613028463,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 1.2690048829183067,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 1.2844113436115598,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 1.292029059586377,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 1.287994472033264,
             "is_revised": false
           }
         ]
@@ -321015,7 +323195,37 @@
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 14.730294726986534,
+            "Daily flow": 14.65121356159865,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 14.33715109773058,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 14.036717039867346,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 13.803970278399744,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 13.732869499619294,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 13.738717991984329,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 13.780157453226847,
             "is_revised": false
           }
         ]
@@ -324652,6 +326862,36 @@
             "date": "2026-12-18",
             "IO": 32.62,
             "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 32.62,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 32.62,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 32.62,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 32.62,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 32.62,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "IO": 31.901,
+            "is_revised": false
           }
         ]
       }
@@ -327904,6 +330144,36 @@
           },
           {
             "date": "2026-12-18",
+            "Minimum flow": 0.141584232965968,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Minimum flow": 0.141584232965968,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Minimum flow": 0.141584232965968,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Minimum flow": 0.141584232965968,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Minimum flow": 0.141584232965968,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Minimum flow": 0.141584232965968,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
             "Minimum flow": 0.141584232965968,
             "is_revised": false
           }
@@ -332049,6 +334319,42 @@
             "Industrial IO": 4.25,
             "Non-industrial IO": 8.5,
             "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Industrial IO": 4.25,
+            "Non-industrial IO": 8.5,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Industrial IO": 4.25,
+            "Non-industrial IO": 8.5,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Industrial IO": 4.25,
+            "Non-industrial IO": 8.5,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Industrial IO": 4.25,
+            "Non-industrial IO": 8.5,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Industrial IO": 4.25,
+            "Non-industrial IO": 8.5,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Industrial IO": 4.25,
+            "Non-industrial IO": 8.5,
+            "is_revised": false
           }
         ]
       }
@@ -335331,6 +337637,36 @@
           {
             "date": "2026-12-18",
             "IO": 10.28,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 10.28,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 10.28,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 10.28,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 10.28,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 10.28,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "IO": 9.89,
             "is_revised": false
           }
         ]
@@ -339292,8 +341628,50 @@
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 1.3823477750220245,
+            "Daily flow": 1.378123573591242,
             "Q80": 0.56,
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 1.3617937910667144,
+            "Q80": 0.56,
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 1.3457035698058977,
+            "Q80": 0.56,
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 1.3253503837317824,
+            "Q80": 0.56,
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 1.3063337708735376,
+            "Q80": 0.56,
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 1.2896825831831946,
+            "Q80": 0.56,
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 1.2759561235416956,
+            "Q80": 0.534,
             "IO": 0.7,
             "is_revised": false
           }
@@ -342915,6 +345293,36 @@
             "date": "2026-12-18",
             "IO": 32.62,
             "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 32.62,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 32.62,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 32.62,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 32.62,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 32.62,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "IO": 31.901,
+            "is_revised": false
           }
         ]
       }
@@ -346250,13 +348658,49 @@
           },
           {
             "date": "2026-12-17",
-            "Daily flow": 0.23197022290927738,
+            "Daily flow": 0.4205531372630839,
             "IO": 0.468,
             "is_revised": false
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 0.22576434039435014,
+            "Daily flow": 0.40961635564342785,
+            "IO": 0.468,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 0.40333738331244157,
+            "IO": 0.468,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 0.3986022035937589,
+            "IO": 0.468,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 0.39154169957433876,
+            "IO": 0.468,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 0.385506207813207,
+            "IO": 0.468,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 0.38060551186202074,
+            "IO": 0.468,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 0.37930421783934387,
             "IO": 0.468,
             "is_revised": false
           }
@@ -352522,7 +354966,37 @@
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 9.482417331343298,
+            "Daily flow": 9.522530411954627,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 9.682770710424057,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 9.808535940614796,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 9.783610666121135,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 9.584864599777742,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 9.315103334547414,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 9.130524841579955,
             "is_revised": false
           }
         ]
@@ -355862,6 +358336,36 @@
           },
           {
             "date": "2026-12-18",
+            "Minimum flow": 0.566336931863872,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Minimum flow": 0.566336931863872,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Minimum flow": 0.566336931863872,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Minimum flow": 0.566336931863872,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Minimum flow": 0.566336931863872,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Minimum flow": 0.566336931863872,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
             "Minimum flow": 0.566336931863872,
             "is_revised": false
           }
@@ -369832,6 +372336,36 @@
             "date": "2026-12-18",
             "Minimum flow": 0.17,
             "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Minimum flow": 0.17,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Minimum flow": 0.17,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Minimum flow": 0.17,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Minimum flow": 0.17,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Minimum flow": 0.17,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Minimum flow": 0.17,
+            "is_revised": false
           }
         ]
       }
@@ -377395,16 +379929,58 @@
           },
           {
             "date": "2026-12-17",
-            "Daily flow": 0.7306704782436536,
+            "Daily flow": 0.7409213644461925,
             "Q80": 0.75,
             "Q95": 0.508,
             "is_revised": false
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 0.716746275505127,
+            "Daily flow": 0.7211730023459393,
             "Q80": 0.75,
             "Q95": 0.508,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 0.7023822963620729,
+            "Q80": 0.75,
+            "Q95": 0.508,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 0.6973246718848585,
+            "Q80": 0.75,
+            "Q95": 0.508,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 0.6944672924882549,
+            "Q80": 0.75,
+            "Q95": 0.508,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 0.6864944501192758,
+            "Q80": 0.75,
+            "Q95": 0.508,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 0.681707077479298,
+            "Q80": 0.75,
+            "Q95": 0.508,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 0.6808299495395326,
+            "Q80": 0.7010000000000001,
+            "Q95": 0.309,
             "is_revised": false
           }
         ]
@@ -380521,7 +383097,37 @@
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 1.2867601496848933,
+            "Daily flow": 1.2722459899579779,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 1.2202201169122922,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 1.1917346652871,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 1.1779008995140174,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 1.1538910841076404,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 1.118118342529447,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 1.099233653039309,
             "is_revised": false
           }
         ]
@@ -384730,6 +387336,42 @@
             "Industrial IO": 4.25,
             "Non-industrial IO": 8.5,
             "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Industrial IO": 4.25,
+            "Non-industrial IO": 8.5,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Industrial IO": 4.25,
+            "Non-industrial IO": 8.5,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Industrial IO": 4.25,
+            "Non-industrial IO": 8.5,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Industrial IO": 4.25,
+            "Non-industrial IO": 8.5,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Industrial IO": 4.25,
+            "Non-industrial IO": 8.5,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Industrial IO": 4.25,
+            "Non-industrial IO": 8.5,
+            "is_revised": false
           }
         ]
       }
@@ -388925,9 +391567,51 @@
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 0.6054500221038891,
+            "Daily flow": 0.603895067122952,
             "Q80": 0.20800000000000002,
             "Q95": 0.14200000000000002,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 0.5975258376847772,
+            "Q80": 0.20800000000000002,
+            "Q95": 0.14200000000000002,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 0.5906352752864198,
+            "Q80": 0.20800000000000002,
+            "Q95": 0.14200000000000002,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 0.5831976415458483,
+            "Q80": 0.20800000000000002,
+            "Q95": 0.14200000000000002,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 0.574369879853597,
+            "Q80": 0.20800000000000002,
+            "Q95": 0.14200000000000002,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 0.5651444877868385,
+            "Q80": 0.20800000000000002,
+            "Q95": 0.14200000000000002,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 0.5600770377150106,
+            "Q80": 0.181,
+            "Q95": 0.148,
             "is_revised": false
           }
         ]
@@ -393208,16 +395892,58 @@
           },
           {
             "date": "2026-12-17",
-            "Daily flow": 7.869730805788046,
+            "Daily flow": 5.140607784395914,
             "Q80": 4.36,
             "Q95": 3.35,
             "is_revised": false
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 7.829062019726874,
+            "Daily flow": 5.0276477636326975,
             "Q80": 4.36,
             "Q95": 3.35,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 4.930696348938358,
+            "Q80": 4.36,
+            "Q95": 3.35,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 4.864181212628843,
+            "Q80": 4.36,
+            "Q95": 3.35,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 4.821873940934723,
+            "Q80": 4.36,
+            "Q95": 3.35,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 4.782795475496205,
+            "Q80": 4.36,
+            "Q95": 3.35,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 4.731295473745609,
+            "Q80": 4.36,
+            "Q95": 3.35,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 4.7021282832426445,
+            "Q80": 4.13,
+            "Q95": 3.24,
             "is_revised": false
           }
         ]
@@ -396992,15 +399718,57 @@
           },
           {
             "date": "2026-12-17",
-            "Daily flow": 0.19359865411336669,
+            "Daily flow": 0.33229699519220146,
             "Q80": 0.07200000000000001,
             "IO": 0.7,
             "is_revised": false
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 0.1894579518200814,
+            "Daily flow": 0.3146941907049859,
             "Q80": 0.07200000000000001,
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 0.3054442708333415,
+            "Q80": 0.07200000000000001,
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 0.2866399839745345,
+            "Q80": 0.07200000000000001,
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 0.27096730769238003,
+            "Q80": 0.07200000000000001,
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 0.26498605769229927,
+            "Q80": 0.07200000000000001,
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 0.2518588616144559,
+            "Q80": 0.07200000000000001,
+            "IO": 0.7,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 0.24701577087850524,
+            "Q80": 0.064,
             "IO": 0.7,
             "is_revised": false
           }
@@ -402501,7 +405269,37 @@
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 129.49733489612274,
+            "Daily flow": 129.16940861845345,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 127.8539464823148,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 126.52354844710528,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 125.36769319210022,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 124.74843225166359,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 124.09340332288446,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 123.65677130653982,
             "is_revised": false
           }
         ]
@@ -406811,16 +409609,58 @@
           },
           {
             "date": "2026-12-17",
-            "Daily flow": 0.8636903610794107,
+            "Daily flow": 0.9358103556475303,
             "Q80": 0.8200000000000001,
             "Q95": 0.5670000000000001,
             "is_revised": false
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 0.847817339696756,
+            "Daily flow": 0.9144617619700699,
             "Q80": 0.8200000000000001,
             "Q95": 0.5670000000000001,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 0.8934302602183929,
+            "Q80": 0.8200000000000001,
+            "Q95": 0.5670000000000001,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 0.8730447453947359,
+            "Q80": 0.8200000000000001,
+            "Q95": 0.5670000000000001,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 0.8570176451363718,
+            "Q80": 0.8200000000000001,
+            "Q95": 0.5670000000000001,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 0.8453029112248961,
+            "Q80": 0.8200000000000001,
+            "Q95": 0.5670000000000001,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 0.8353323879297218,
+            "Q80": 0.8200000000000001,
+            "Q95": 0.5670000000000001,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 0.8286361924967964,
+            "Q80": 0.75,
+            "Q95": 0.426,
             "is_revised": false
           }
         ]
@@ -419586,7 +422426,37 @@
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 2.4615263847503264,
+            "Daily flow": 2.4373064916701632,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 2.3472336024215217,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 2.285017594190528,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 2.2335513076883062,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 2.152623557378132,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 2.0927559184009654,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 2.0599996534307303,
             "is_revised": false
           }
         ]
@@ -426742,6 +429612,36 @@
             "date": "2026-12-18",
             "IO": 999.0,
             "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 999.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 999.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 999.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 999.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 999.0,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "IO": 999.0,
+            "is_revised": false
           }
         ]
       }
@@ -429926,6 +432826,36 @@
           },
           {
             "date": "2026-12-18",
+            "Minimum flow": 0.141584232965968,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Minimum flow": 0.141584232965968,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Minimum flow": 0.141584232965968,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Minimum flow": 0.141584232965968,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Minimum flow": 0.141584232965968,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Minimum flow": 0.141584232965968,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
             "Minimum flow": 0.141584232965968,
             "is_revised": false
           }
@@ -433151,6 +436081,36 @@
           },
           {
             "date": "2026-12-18",
+            "IO": 0.311,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "IO": 0.311,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "IO": 0.311,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "IO": 0.311,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "IO": 0.311,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "IO": 0.311,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
             "IO": 0.311,
             "is_revised": false
           }
@@ -438078,10 +441038,58 @@
           },
           {
             "date": "2026-12-18",
-            "Daily flow": 5.983201420063779,
+            "Daily flow": 5.9653029737256205,
             "Q80": 4.11,
             "Q95": 2.88,
             "IO": 5.65,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-19",
+            "Daily flow": 5.883224571620485,
+            "Q80": 4.11,
+            "Q95": 2.88,
+            "IO": 5.65,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-20",
+            "Daily flow": 5.79422436247874,
+            "Q80": 4.11,
+            "Q95": 2.88,
+            "IO": 5.65,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-21",
+            "Daily flow": 5.772142304983119,
+            "Q80": 4.11,
+            "Q95": 2.88,
+            "IO": 5.65,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-22",
+            "Daily flow": 5.723445893428821,
+            "Q80": 4.11,
+            "Q95": 2.88,
+            "IO": 5.65,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-23",
+            "Daily flow": 5.651997698134359,
+            "Q80": 4.11,
+            "Q95": 2.88,
+            "IO": 5.65,
+            "is_revised": false
+          },
+          {
+            "date": "2026-12-24",
+            "Daily flow": 5.591637873308299,
+            "Q80": 3.79,
+            "Q95": 2.64,
+            "IO": 5.44,
             "is_revised": false
           }
         ]
